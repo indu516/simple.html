@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Learning Platform</title>
+</head>
+<body>
+
+    <h1>Learning Platform Registration</h1>
+
+    <!-- Section 1: Personal Information -->
+    <section>
+        <h2>Personal Information</h2>
+        <form>
+            <label for="fullname">Full Name:</label>
+            <input type="text" id="fullname" name="fullname" required><br><br>
+
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email" required><br><br>
+
+            <label for="dob">Date of Birth:</label>
+            <input type="date" id="dob" name="dob"><br><br>
+        </form>
+    </section>
+
+    <!-- Section 2: Course Selection -->
+    <section>
+        <h2>Course Selection</h2>
+        <form>
+            <label for="course">Choose a Course:</label>
+            <select id="course" name="course">
+                <option value="python">Python Programming</option>
+                <option value="sql">SQL & Databases</option>
+                <option value="ml">Machine Learning</option>
+                <option value="web">Web Development</option>
+            </select><br><br>
+
+            <fieldset>
+                <legend>Preferred Learning Mode:</legend>
+                <input type="radio" id="online" name="mode" value="online" checked>
+                <label for="online">Online</label>
+
+                <input type="radio" id="offline" name="mode" value="offline">
+                <label for="offline">Offline</label>
+            </fieldset>
+        </form>
+    </section>
+
+    <!-- Section 3: Accessibility Preferences -->
+    <section>
+        <h2>Accessibility Preferences</h2>
+        <form>
+            <fieldset>
+                <legend>Choose Accessibility Options:</legend>
+                <input type="checkbox" id="captions" name="accessibility" value="captions">
+                <label for="captions">Closed Captions</label><br>
+
+                <input type="checkbox" id="screenreader" name="accessibility" value="screenreader">
+                <label for="screenreader">Screen Reader Support</label><br>
+
+                <input type="checkbox" id="highcontrast" name="accessibility" value="highcontrast">
+                <label for="highcontrast">High Contrast Mode</label>
+            </fieldset>
+        </form>
+    </section>
+
+    <!-- Section 4: Feedback -->
+    <section>
+        <h2>Feedback</h2>
+        <form>
+            <label for="feedback">Your Feedback:</label>
